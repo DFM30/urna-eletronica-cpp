@@ -1,0 +1,13 @@
+# Binarios e diretorios de compilacao
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+UrnaPOO
+
+# Dados gerados em execucao (nao ignorar os arquivos de exemplo versionados)
+eleicao.txt
+candidatos.txt
+eleitores.txt
+votos.txt
